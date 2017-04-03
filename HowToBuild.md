@@ -1,12 +1,14 @@
 # How to build
 
-First of all, we need some third partys:
+First of all, we need some third party libraries:
 
 * ncurses
 * jsoncpp
 * log4cplus
 * rote
 * sshpass
+
+If you have some build problems, you can read [Q&A](Q&A) for help. If your quesion is not answered there, just send me a issuse.
 
 ## Install ncurses
 
