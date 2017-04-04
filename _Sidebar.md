@@ -5,5 +5,6 @@ Welcome to omnitty wiki!
 * [Preferences](OmnittyConfig)
 * [Machine List](MachineList)
 * [Command Matrix](CommandMatrix)
+* [Change Log](ChangeLog)
 * [Q&A](Q&A)
 
