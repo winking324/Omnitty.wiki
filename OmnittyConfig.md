@@ -35,7 +35,7 @@ The configuration file is located in `~/.omnitty/config.json` which in json form
 
     Feature | Details
     --- | ---
-    MachineFilePath | Load [machines]() from file when program start.
+    MachineFilePath | Load [machines](MachineList) from file when program start.
 
 * SSH:
 
