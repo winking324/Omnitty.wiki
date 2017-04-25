@@ -1,4 +1,4 @@
-## version 0.4.0 - released -
+## version 0.4.0 - released 2017-04-25
 
 * rewrite in C++
 * support load configurations from a file
